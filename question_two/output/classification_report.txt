@@ -1,0 +1,23 @@
+Accuracy: 0.9484
+
+                           precision    recall  f1-score   support
+
+            George W Bush       0.99      1.00      1.00       133
+             Colin Powell       0.97      1.00      0.98        59
+               Tony Blair       0.83      0.94      0.88        36
+          Donald Rumsfeld       0.97      0.94      0.95        31
+        Gerhard Schroeder       0.93      0.96      0.95        27
+             Ariel Sharon       0.95      0.95      0.95        19
+              Hugo Chavez       1.00      0.72      0.84        18
+        Junichiro Koizumi       0.88      1.00      0.94        15
+            Jean Chretien       0.88      1.00      0.93        14
+            John Ashcroft       1.00      0.77      0.87        13
+           Jacques Chirac       0.88      0.54      0.67        13
+          Serena Williams       1.00      1.00      1.00        13
+           Vladimir Putin       1.00      0.92      0.96        12
+Luiz Inacio Lula da Silva       0.92      1.00      0.96        12
+  Gloria Macapagal Arroyo       0.83      0.91      0.87        11
+
+                 accuracy                           0.95       426
+                macro avg       0.93      0.91      0.92       426
+             weighted avg       0.95      0.95      0.95       426
