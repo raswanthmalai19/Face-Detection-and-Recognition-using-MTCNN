@@ -1,0 +1,6 @@
+mtcnn
+tensorflow
+opencv-python
+matplotlib
+numpy
+jupyter
